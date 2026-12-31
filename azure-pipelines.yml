@@ -8,8 +8,8 @@ pool:
   vmImage: ubuntu-latest
 
 variables:
-  dockerRegistryServiceConnection: 'dockerhub-connection'
-  sshServiceConnection: 'azure-vm-connection'
+  dockerRegistryServiceConnection: 'docker-service-connection'
+  sshServiceConnection: 'ssh-service-connection'
 
   imageRepository: 'kunalparihar8/webrepo'
   imageTag: '$(Build.BuildId)'
