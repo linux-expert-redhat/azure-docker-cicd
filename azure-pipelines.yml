@@ -77,16 +77,16 @@ stages:
 
           echo "Stopping old container"
 
-          docker stop webapp || true
+          docker stop webrepo || true
 
           echo "Removing old container"
 
-          docker rm webapp || true
+          docker rm webrepo || true
 
           echo "Starting new container"
 
           docker run -d \
-            --name webapp \
+            --name webrepo \
             --restart always \
             -p 80:80 \
             $(imageRepository):$(imageTag)
